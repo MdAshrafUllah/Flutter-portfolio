@@ -2,6 +2,7 @@ import { AnimatePresence, motion } from "framer-motion";
 import { Code, Github, Layout, Package, Smartphone } from "lucide-react";
 import { useState } from "react";
 import { useTranslation } from "react-i18next";
+import alRahiqLogo from "../assets/projects/al_rahiq_driver.png";
 import bmiCalculatorImg from "../assets/projects/bmi_calculator.png";
 import circleNavBarImg from "../assets/projects/circle_nav_bar.gif";
 import ePicImg from "../assets/projects/e-pic.png";
@@ -9,9 +10,12 @@ import hyipLabImg from "../assets/projects/hyiplab.png";
 import intlMobileFieldImg from "../assets/projects/intl_mobile_field.png";
 import myCoufierImg from "../assets/projects/my_coufier.png";
 import psGlobalImg from "../assets/projects/ps-global.jpg";
+import qataratAppImg from "../assets/projects/qatarat_customer.png";
+import SEDriverLogo from "../assets/projects/smart_execution_driver.png";
 import squareFurnitureImg from "../assets/projects/square_furniture.jpg";
 import ticTacToeImg from "../assets/projects/tic_tac_toe.png";
 import weatherAppImg from "../assets/projects/weather_app.jpg";
+import woodEscapeLogo from "../assets/projects/wood_escape_logo.png";
 import Section from "../components/Section";
 
 export default function Projects() {
@@ -50,16 +54,22 @@ export default function Projects() {
     (p, index) => ({
       ...p,
       image: [
-        ePicImg,
-        psGlobalImg,
-        hyipLabImg,
-        intlMobileFieldImg,
-        circleNavBarImg,
-        bmiCalculatorImg,
-        weatherAppImg,
-        ticTacToeImg,
-        squareFurnitureImg,
+        alRahiqLogo,
+        SEDriverLogo,
+        woodEscapeLogo,
+        qataratAppImg,
+        qataratAppImg,
         myCoufierImg,
+        myCoufierImg,
+        squareFurnitureImg,
+        ticTacToeImg,
+        weatherAppImg,
+        bmiCalculatorImg,
+        circleNavBarImg,
+        intlMobileFieldImg,
+        hyipLabImg,
+        psGlobalImg,
+        ePicImg,
       ][index],
     }),
   );
