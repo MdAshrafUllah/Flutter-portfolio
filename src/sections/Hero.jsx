@@ -16,6 +16,7 @@ export default function Hero() {
   const [typingSpeed, setTypingSpeed] = useState(150);
 
   const words = ["Android Apps", "iOS Apps", "Web Apps", "Desktop Apps"];
+  const cvUrl = `${import.meta.env.BASE_URL}Md Ashraf Ullah.pdf`;
 
   useEffect(() => {
     const handleTyping = () => {
@@ -81,7 +82,8 @@ export default function Hero() {
               {t("hero.explore")} <ArrowRight size={20} />
             </a>
             <a
-              href="/Md Ashraf Ullah.pdf"
+              href={cvUrl}
+              download="Md Ashraf Ullah.pdf"
               className="px-8 py-4 glass-card rounded-2xl font-bold flex items-center gap-2 hover:bg-slate-50 dark:hover:bg-slate-800 transition-all border border-slate-200 dark:border-slate-800">
               {t("hero.cv")} <Download size={18} />
             </a>
