@@ -1,10 +1,4 @@
-import {
-  ArrowRight,
-  Download,
-  Github,
-  Linkedin,
-  TwitterIcon,
-} from "lucide-react";
+import { ArrowRight, Download, Github, Linkedin } from "lucide-react";
 import { useEffect, useState } from "react";
 import { useTranslation } from "react-i18next";
 
@@ -104,11 +98,6 @@ export default function Hero() {
                 href="https://www.linkedin.com/in/mdashrafullah/"
                 className="text-slate-400 hover:text-primary transition-colors">
                 <Linkedin size={20} />
-              </a>
-              <a
-                href="https://x.com/MdAshrafUllah9"
-                className="text-slate-400 hover:text-primary transition-colors">
-                <TwitterIcon size={20} />
               </a>
             </div>
           </div>

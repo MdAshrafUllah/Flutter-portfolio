@@ -1,4 +1,4 @@
-import { Github, Linkedin, Mail, MapPin, Send, Twitter } from "lucide-react";
+import { Github, Linkedin, Mail, MapPin, Send } from "lucide-react";
 import { useState } from "react";
 import { useTranslation } from "react-i18next";
 import Section from "../components/Section";
@@ -72,16 +72,16 @@ export default function Contact() {
 
             <div className="mt-12 pt-8 border-t border-slate-100 dark:border-slate-800">
               <div className="flex gap-4">
-                {[<Github />, <Linkedin />, <Twitter />].map((icon, i) => (
+                {[
+                  { icon: <Github />, href: "https://github.com/mdashrafullah" },
+                  {
+                    icon: <Linkedin />,
+                    href: "https://linkedin.com/in/mdashrafullah",
+                  },
+                ].map(({ icon, href }) => (
                   <a
-                    key={i}
-                    href={
-                      i === 0
-                        ? "https://github.com/mdashrafullah"
-                        : i === 1
-                          ? "https://linkedin.com/in/mdashrafullah"
-                          : "https://twitter.com/mdashrafullah9"
-                    }
+                    key={href}
+                    href={href}
                     target="_blank"
                     rel="noreferrer"
                     className="p-3 glass-card rounded-xl hover:bg-primary hover:text-white transition-all duration-300">
